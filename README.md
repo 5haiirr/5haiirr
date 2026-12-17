@@ -1,4 +1,4 @@
-# Hi, I'm Khair Al-Deen 👋
+# Hi, I'm Khair-Aldeen 👋
 
 ### Aspiring AWS Cloud Engineer | Cloud & DevOps
 
