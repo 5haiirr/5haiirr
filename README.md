@@ -48,12 +48,6 @@ Currently transitioning into AWS Cloud Engineering and DevOps, combining my soft
 - Docker & Containerization
 - DevOps & Infrastructure Automation
 
-## 📂 Cloud Projects
-
-| Project | Technologies | Description |
-|---------|--------------|-------------|
-| [AWS IAM Secure Access](https://github.com/5haiirr/aws-iam-secure-access) | IAM, EC2, S3, AWS CLI | Secure access management, least privilege, IAM policies, and access verification. |
-
 ## 🎯 Career Goals
 
 - Become an AWS Cloud Engineer.
